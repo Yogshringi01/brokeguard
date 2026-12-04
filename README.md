@@ -2,9 +2,9 @@
 
 A single-file (`index.html`) interactive payday survival calculator built for Bengaluru IT freshers and salaried professionals to track daily spending against a dynamic 30-day cap, spot monthly money leaks, and survive from payday to payday.
 
-## Live Demo
-- **Live URL:** *(Add your Vercel deployment URL here)*
-- **Repository:** *(Add your GitHub repository URL here)*
+## Live Demo & Links
+- **Live App (Vercel):** https://brokeguard.vercel.app/
+- **GitHub Repository:** https://github.com/Yogshringi01/brokeguard
 
 ## Core Features
 - **30-Day Dynamic Daily Cap Engine:** Computes your starting daily allowance from `(Monthly Salary + Extra Cash Buffer - Day 30 Reserve) / 30` and automatically recalculates remaining daily limits after every logged day.
@@ -27,6 +27,5 @@ A single-file (`index.html`) interactive payday survival calculator built for Be
 ## Project Structure
 ```text
 .
-├── index.html      # Complete BrokeGuard application (styles, SVG hologram, & survival engine)
-├── README.md       # Project documentation
-└── screenshot.png  # Application preview screenshot
+├── index.html   # Complete BrokeGuard application (styles, SVG hologram, & survival engine)
+└── README.md    # Project documentation and live links
